@@ -44,6 +44,8 @@ An evidence-based professional case study covering:
 
 The public demonstration uses synthetic data and reconstructed examples without exposing proprietary application source code or original business records.
 
+**Case study:** [Reverse-Engineering a monday.com Operation](https://github.com/Juliano-Coutinho/reverse-engineering-a-monday-operation)
+
 ## Research & Development
 
 Through **Coutinho Labs**, my independent initiative, I explore:
